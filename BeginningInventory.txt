@@ -1,0 +1,10 @@
+Category,ID,Name,Price,Quantity,ReorderLevel,CategoryValue
+Tops,T001,Classic White Tee,349.00,40,10,M
+Tops,T002,Oversized Hoodie,1299.00,8,10,L
+Tops,T003,Polo Shirt,599.00,25,8,L
+Bottoms,B001,Slim Denim Jeans,1599.00,30,8,Slim
+Bottoms,B002,Cargo Shorts,799.00,6,10,Loose
+Bottoms,B003,Chino Pants,1199.00,18,6,Regular
+Footwear,F001,Canvas Sneakers,1899.00,20,5,42
+Footwear,F002,Rubber Slippers,299.00,50,15,40
+Footwear,F003,Leather Loafers,2799.00,4,5,43
